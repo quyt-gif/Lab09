@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    padding: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* FORM */
+form {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+form input {
+    padding: 8px;
+    margin-right: 8px;
+    margin-bottom: 10px;
+    width: 180px;
+}
+
+form button {
+    padding: 8px 16px;
+    background: #0d6efd;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #0b5ed7;
+}
+
+/* TABLE */
+table {
+    background: #fff;
+    border-collapse: collapse;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background: #0d6efd;
+    color: #fff;
+}
+
+/* BUTTONS */
+button.edit {
+    background: #ffc107;
+    border: none;
+    padding: 5px 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button.delete {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button.edit:hover {
+    background: #e0a800;
+}
+
+button.delete:hover {
+    background: #c82333;
+}
+
+/* NO DATA */
+#student-list tr td[colspan] {
+    color: #777;
+    font-style: italic;
+}
